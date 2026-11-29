@@ -252,5 +252,7 @@ Staff: fab and field updates."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
